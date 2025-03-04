@@ -12,7 +12,7 @@ FileMaker Cloud Provider for Apache Airflow
 .. image:: https://arkapps-assessts.s3.us-east-1.amazonaws.com/ark-logo.png
     :target: https://www.arktci.com
     :alt: ArkTCI Logo
-    :width: 200px
+    :width: 100px
 
 A comprehensive Apache Airflow provider for FileMaker Cloud that enables seamless integration with FileMaker's OData API.
 
@@ -147,12 +147,12 @@ Company Information
 .. image:: https://arkapps-assessts.s3.us-east-1.amazonaws.com/ark-logo.png
     :target: https://www.arktci.com
     :alt: ArkTCI Logo
-    :width: 150px
+    :width: 100px
+    :height: 80Px
 
 This provider is developed and maintained by `ArkTCI <https://www.arktci.com>`_, specialists in data integration and automation solutions.
 
 - Website: `https://www.arktci.com <https://www.arktci.com>`_
-- Contact: `info@arktci.com <mailto:info@arktci.com>`_
 - Contact: `josh@arktci.com <mailto:josh@arktci.com>`_
 
 Indices and tables
