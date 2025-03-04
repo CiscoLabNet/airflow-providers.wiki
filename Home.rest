@@ -148,7 +148,6 @@ Company Information
     :target: https://www.arktci.com
     :alt: ArkTCI Logo
     :width: 100px
-    :height: 80Px
 
 This provider is developed and maintained by `ArkTCI <https://www.arktci.com>`_, specialists in data integration and automation solutions.
 
